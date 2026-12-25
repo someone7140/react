@@ -1,0 +1,2 @@
+VITE_GOOGLE_CLIENT_ID=google-api-key
+VITE_PUBLIC_API_URL=http://localhost:5173
